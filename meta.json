@@ -1,0 +1,7 @@
+{
+  "name": "Waydo",
+  "description": "Road trip planner — plan multi-day trips with Google Maps routes, stops, photos, alternative routes, shareable links and premium subscriptions.",
+  "imageUrl": "https://github.com/wiktormalyska/waydo-public/blob/master/meta_photo.png?raw=true",
+  "technologies": ["React", "TypeScript", "Vite", "JoyUI", "Python", "FastAPI", "MariaDB", "Stripe", "Google Maps", "Docker"],
+  "websiteUrl": "https://waydo.app"
+}
